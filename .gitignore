@@ -1,0 +1,17 @@
+.ipynb_checkpoints/
+*.pyc
+*.png
+*.tif
+*.jpg
+*.pth
+*.mat
+*.npy
+*.slurm
+*.out
+.eggs
+.DS_Store
+evaluate_results*
+experiments
+tb_logger
+explain*
+core-*
