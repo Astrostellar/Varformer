@@ -22,9 +22,9 @@ datasets:
   prefetch_mode: ~
 
   train:
-    file_paths: ['/mnt/nas/songzhiyun/project/lowdose/data/Mayo_Grand_Challenge/dongluo_npy/npy/train',]
-    score_list_input: ['/mnt/nas/songzhiyun/project/lowdose/data/Mayo_Grand_Challenge/mayo_var_input.txt',]
-    score_list_output: ['/mnt/nas/songzhiyun/project/lowdose/data/Mayo_Grand_Challenge/mayo_var_output.txt',]
+    file_paths: ['../../data/Mayo_Grand_Challenge/npy/train/input',]
+    score_list_input: null
+    score_list_output: null
 
     slice_builder:
       name: SliceBuilder
@@ -43,9 +43,9 @@ datasets:
           expand_dims: false
   test:
     ori_file_path: '../../data/Mayo_Grand_Challenge/Training_Image_nii'
-    file_paths: ['/mnt/nas/songzhiyun/project/lowdose/data/Mayo_Grand_Challenge/dongluo_npy/npy/val',]
-    score_list_input: ['/mnt/nas/songzhiyun/project/lowdose/data/Mayo_Grand_Challenge/mayo_val_var_input.txt',]
-    score_list_output: ['/mnt/nas/songzhiyun/project/lowdose/data/Mayo_Grand_Challenge/mayo_val_var_output.txt',]
+    file_paths: ['../../data/Mayo_Grand_Challenge/npy/val/input',]
+    score_list_input: null
+    score_list_output: null
 
     trunc_min: -160.0
     trunc_max: 240.0

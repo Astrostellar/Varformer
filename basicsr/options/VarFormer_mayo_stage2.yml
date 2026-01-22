@@ -1,7 +1,7 @@
 # general settings
 name: VarFormer2
 model_type: VarFormerIdxModel4_2_losszd
-num_gpu: 1
+num_gpu: 2
 manual_seed: 114514 
 scale: 1
 crop_border: 0
@@ -17,14 +17,14 @@ datasets:
   gt_sizes: [256,]  # Patch sizes for progressive training.
 
   num_worker_per_gpu: 1
-  batch_size_per_gpu: 1
+  batch_size_per_gpu: 4
   dataset_enlarge_ratio: 10
   prefetch_mode: ~
 
   train:
-    file_paths: ['/mnt/nas/songzhiyun/project/lowdose/data/Mayo_Grand_Challenge/dongluo_npy/npy/train',]
-    score_list_input: ['/mnt/nas/songzhiyun/project/lowdose/data/Mayo_Grand_Challenge/mayo_var_input.txt',]
-    score_list_output: ['/mnt/nas/songzhiyun/project/lowdose/data/Mayo_Grand_Challenge/mayo_var_output.txt',]
+    file_paths: ['../../data/Mayo_Grand_Challenge/npy/train/input',]
+    score_list_input: null
+    score_list_output: null
 
     slice_builder:
       name: SliceBuilder
@@ -43,9 +43,9 @@ datasets:
           expand_dims: false
   test:
     ori_file_path: '../../data/Mayo_Grand_Challenge/Training_Image_nii'
-    file_paths: ['/mnt/nas/songzhiyun/project/lowdose/data/Mayo_Grand_Challenge/dongluo_npy/npy/val',]
-    score_list_input: ['/mnt/nas/songzhiyun/project/lowdose/data/Mayo_Grand_Challenge/mayo_val_var_input.txt',]
-    score_list_output: ['/mnt/nas/songzhiyun/project/lowdose/data/Mayo_Grand_Challenge/mayo_val_var_output.txt',]
+    file_paths: ['../../data/Mayo_Grand_Challenge/npy/val/input',]
+    score_list_input: null
+    score_list_output: null
 
     trunc_min: -160.0
     trunc_max: 240.0
